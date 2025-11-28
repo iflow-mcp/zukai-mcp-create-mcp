@@ -1,5 +1,5 @@
 {
-	"name": "create-mcp",
+	"name": "@iflow-mcp/create-mcp",
 	"version": "0.4.17",
 	"type": "module",
 	"description": "CLI tool to quickly scaffold new MCP servers",
